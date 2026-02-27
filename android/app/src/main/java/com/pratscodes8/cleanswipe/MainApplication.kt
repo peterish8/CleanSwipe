@@ -1,4 +1,4 @@
-package com.cleanswipe
+package com.pratscodes8.cleanswipe
 
 import android.app.Application
 import android.content.res.Configuration

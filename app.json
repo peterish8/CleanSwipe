@@ -2,6 +2,13 @@
   "expo": {
     "name": "cleanswipe",
     "slug": "cleanswipe",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "scheme": "cleanswipe",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.pratscodes8.cleanswipe"
+    }
   }
 }
